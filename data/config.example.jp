@@ -10,6 +10,7 @@ domains: {
   "is-a.stupid.cat": "is-a.stupid.cat",
   "has-a.space": "has-a.space",
   "is-a.wiki": "is-a-wiki",
+  "loves.motorcycles": "loves.motorcycles"
 }
 
 [webhook]
